@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="documentation.html">Project documentation</a>
+      <a href="demo.html" aria-current="page">Demo</a>
+    </nav>
+  </header>
+
+  <main id="main" class="empty-page">
+
+    <p class="eyebrow">Singapore Botanic Gardens</p>
+    <h1>Project demo</h1>
+
+    <p class="timeline-intro">
+      Explore our preliminary prototype of the Lightweight
+      Image Recognition App for Singapore Botanic Gardens.
+      The application allows visitors to identify plants,
+      access educational information and keep track of
+      their discoveries using their Android smartphone.
+    </p>
+
+    <p class="status">
+      <span aria-hidden="true"></span>
+      Preliminary prototype
+    </p>
+
+    <!-- Prototype overview -->
+
+    <div class="demo-stats">
+      <div class="demo-stat">
+        <strong>14</strong>
+        <span>Supported plant species</span>
+      </div>
+
+      <div class="demo-stat">
+        <strong>Offline</strong>
+        <span>On-device recognition</span>
+      </div>
+ 
+      <div class="demo-stat">
+        <strong>Android 8+</strong>
+        <span>Device compatibility</span>
+      </div>
+    </div>
+
+
+    <!-- 01: Home screen -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">01</p>
+      <h2>App overview</h2>
+
+      <div class="demo-layout">
+
+        <img class="demo-image"
+             src="images/home.png"
+             alt="Application home screen"
+             loading="lazy">
+
+        <div>
+          <p class="demo-description">
+            The home screen provides a simple and accessible
+            interface for visitors to begin identifying plants
+            at Singapore Botanic Gardens.
+          </p>
+
+          <ul>
+            <li>Take a photo using the smartphone camera.</li>
+            <li>Choose an existing image from the gallery.</li>
+            <li>Perform recognition without internet access.</li>
+            <li>Navigate between Home, History, Checklist and Profile.</li>
+          </ul>
+
+          <p>
+            No account is required to use the current
+            prototype's core recognition features.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 02: Image selection -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">02</p>
+      <h2>Capture or upload image</h2>
+
+      <div class="demo-layout">
+
+        <img class="demo-image"
+             src="images/gallery.png"
+             alt="Selecting a plant image from the gallery"
+             loading="lazy">
+
+        <div>
+          <p class="demo-description">
+            Users can capture a photograph of a plant
+            using their smartphone camera or select an
+            existing photograph from their device.
+          </p>
+
+          <p>
+            Images are processed directly on the device
+            instead of being uploaded to an external
+            recognition server.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 03: Image framing -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">03</p>
+      <h2>Image framing</h2>
+
+      <div class="demo-layout">
+
+        <img class="demo-image"
+             src="images/framing.png"
+             alt="Cropping and framing a plant photograph"
+             loading="lazy">
+
+        <div>
+          <p class="demo-description">
+            Before performing image recognition, users
+            can adjust and crop their selected photograph
+            to focus on the plant.
+          </p>
+
+          <ul>
+            <li>Pinch to zoom into the photograph.</li>
+            <li>Drag the image to position the plant.</li>
+            <li>Confirm the selected image using the tick button.</li>
+          </ul>
+
+          <p>
+            Framing helps reduce unnecessary background
+            information and keeps the target plant within
+            the recognition area.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 04: Recognition results -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">04</p>
+      <h2>Plant recognition results</h2>
+
+      <div class="demo-layout">
+
+        <div class="demo-screenshots">
+
+          <img class="demo-image"
+               src="images/recognition.png"
+               alt="Simpoh Air recognition result"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/result-action.png"
+               alt="Available recognition result actions"
+               loading="lazy">
+
+        </div>
+
+        <div>
+          <p class="demo-description">
+            The application uses an on-device machine
+            learning model to identify supported plant
+            species from the selected photograph.
+          </p>
+
+          <p>
+            When the prediction confidence reaches at
+            least 75%, the application displays:
+          </p>
+
+          <ul>
+            <li>Predicted plant name.</li>
+            <li>Prediction confidence score.</li>
+            <li>Reference photograph.</li>
+            <li>Short plant description.</li>
+          </ul>
+
+          <p>
+            In the example shown, the model identifies
+            Simpoh Air with a confidence score of 95%.
+          </p>
+
+          <p>
+            Users can confirm the result, view additional
+            information, search the web or share their
+            discovery.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 05: Unrecognised object -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">05</p>
+      <h2>Unrecognised object handling</h2>
+
+      <div class="demo-layout">
+
+        <div class="demo-screenshots">
+
+          <img class="demo-image"
+               src="images/unrecognised.png"
+               alt="Unrecognised object with suggested matches"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/possible-match.png"
+               alt="Manually selected possible plant match"
+               loading="lazy">
+
+        </div>
+
+        <div>
+          <p class="demo-description">
+            When the prediction confidence falls below
+            75%, the application displays an
+            Unrecognised Object message instead of
+            presenting the prediction as a confident result.
+          </p>
+
+          <ul>
+            <li>Displays up to three possible plant matches.</li>
+            <li>Provides suggestions for taking better photographs.</li>
+            <li>Allows users to manually select a possible match.</li>
+            <li>Allows users to retake or select another photograph.</li>
+          </ul>
+
+          <p>
+            This feature helps users make more informed
+            decisions when the model is uncertain.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 06: Plant information -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">06</p>
+      <h2>Plant information</h2>
+
+      <div class="demo-layout">
+
+        <div class="demo-screenshots">
+
+          <img class="demo-image"
+               src="images/information.png"
+               alt="Detailed plant information page"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/learn-more.png"
+               alt="Learn More and Search the Web options"
+               loading="lazy">
+
+        </div>
+
+        <div>
+          <p class="demo-description">
+            The information page provides educational
+            content about recognised plants, allowing
+            visitors to learn more about the biodiversity
+            of Singapore Botanic Gardens.
+          </p>
+
+          <ul>
+            <li>Common name.</li>
+            <li>Scientific name.</li>
+            <li>Plant category.</li>
+            <li>Location within the Gardens.</li>
+            <li>Plant description and interesting facts.</li>
+          </ul>
+
+          <p>
+            Users can also access NParks Flora &amp; Fauna
+            Web through the Learn More button or perform
+            an additional web search.
+          </p>
+
+          <p>
+            Internet access is required for external links
+            and web searches.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 07: Sharing -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">07</p>
+      <h2>Sharing discoveries</h2>
+
+      <div class="demo-layout">
+
+        <img class="demo-image"
+             src="images/sharing.png"
+             alt="Sharing a plant recognition result"
+             loading="lazy">
+
+        <div>
+          <p class="demo-description">
+            Visitors can share their plant discoveries
+            with friends and family using other
+            applications installed on their smartphone.
+          </p>
+
+          <p>The shared content includes:</p>
+
+          <ul>
+            <li>The captured plant photograph.</li>
+            <li>The identified plant name.</li>
+            <li>A Learn More reference link.</li>
+          </ul>
+
+          <p>
+            Location metadata is removed from photographs
+            before they are saved or shared.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 08: Recognition history -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">08</p>
+      <h2>Recognition history</h2>
+
+      <div class="demo-layout">
+
+        <div class="demo-screenshots">
+
+          <img class="demo-image"
+               src="images/history.png"
+               alt="Previously recognised plants"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/delete-history.png"
+               alt="Deleting a saved recognition result"
+               loading="lazy">
+
+        </div>
+
+        <div>
+          <p class="demo-description">
+            Confirmed recognition results are saved
+            locally on the user's device and displayed
+            in the History section.
+          </p>
+
+          <ul>
+            <li>View previously identified plants.</li>
+            <li>Access saved recognition results.</li>
+            <li>View records in chronological order, newest first.</li>
+            <li>Select and delete unwanted records.</li>
+          </ul>
+
+          <p>
+            The current prototype stores recognition
+            history locally without requiring an account
+            or an online database.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 09: Discovery checklist -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">09</p>
+      <h2>Discovery checklist</h2>
+
+      <div class="demo-layout">
+
+        <img class="demo-image"
+             src="images/checklist.png"
+             alt="Checklist of supported plant species"
+             loading="lazy">
+
+        <div>
+          <p class="demo-description">
+            The discovery checklist encourages visitors
+            to explore Singapore Botanic Gardens by
+            keeping track of the plants they have identified.
+          </p>
+
+          <ul>
+            <li>Displays all 14 supported plant species.</li>
+            <li>Tracks which species have been discovered.</li>
+            <li>Marks a species once its result is saved to History.</li>
+          </ul>
+
+          <p>
+            This feature provides a more interactive
+            and educational experience for visitors
+            exploring the Gardens.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 10: Profile and accounts -->
+
+    <section class="demo-section">
+
+      <p class="eyebrow">10</p>
+      <h2>Profile and account management</h2>
+
+      <span class="demo-pending">Under development</span>
+
+      <div class="demo-layout">
+
+        <div class="demo-screenshots">
+
+          <img class="demo-image"
+               src="images/profile.png"
+               alt="Guest profile screen"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/register.png"
+               alt="User registration screen"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/login.png"
+               alt="User login screen"
+               loading="lazy">
+
+          <img class="demo-image"
+               src="images/reset-password.png"
+               alt="Password recovery screen"
+               loading="lazy">
+
+        </div>
+
+        <div>
+          <p class="demo-description">
+            The preliminary prototype includes user
+            interfaces for account registration, login
+            and password recovery.
+          </p>
+
+          <ul>
+            <li>User registration interface.</li>
+            <li>User login interface.</li>
+            <li>Password recovery interface.</li>
+            <li>Input validation.</li>
+          </ul>
+
+          <p>
+
+          </p>
+
+          <p>
+          
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+   
+    
+    </p>
+
+  </main>
+
+  <footer>
+    Independent project · Singapore Botanic Gardens image recognition
+  </footer>
+
+</body>
+</html>
